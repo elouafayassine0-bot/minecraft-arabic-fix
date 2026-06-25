@@ -1,0 +1,1 @@
+function rev(){let t=i.value;o.value=[...t].reverse().join('')}function cp(){o.select();document.execCommand('copy');alert('تم النسخ')}
